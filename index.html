@@ -5,44 +5,90 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
+
+  <link rel="stylesheet" href="./styles/styles.css" >
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
   <title>Frontend Mentor | FAQ accordion</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
 <body>
 
-  FAQs
+<main >
+<article >
 
-  What is Frontend Mentor, and how will it help me?
+    <section class="card-component" >
+    <section class="faq-logo-component" >
+        <picture >
+            <img src="./assets/images/icon-star.svg" alt="logo" />
+        </picture>
+            <p >FAQs</p>
+    </section >
 
-  Frontend Mentor offers realistic coding challenges to help developers improve their 
-  frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for 
+    <section class="card-body" >
+    <section class="accordion-component" >
+        <div class="accordion-header-component" >
+        <p >What is Frontend Mentor, and how will it help me?</p>
+        <img src="./assets/images/icon-plus.svg" alt="" />
+        <img src="./assets/images/icon-minus.svg" alt="" />
+        </div>
+
+            <p >
+  Frontend Mentor offers realistic coding challenges to help developers improve their
+  frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for
   all levels and ideal for portfolio building.
+            </p>
+    </section>
 
+        <section class="accordion-component" >
+            <div class="accordion-header-component" >
+    <p >
   Is Frontend Mentor free?
+    </p>
+        <img src="./assets/images/icon-plus.svg" alt="" />
+        <img src="./assets/images/icon-minus.svg" alt="" />
+            </div>
 
-  Yes, Frontend Mentor offers both free and premium coding challenges, with the free 
+        <p >
+  Yes, Frontend Mentor offers both free and premium coding challenges, with the free
   option providing access to a range of projects suitable for all skill levels.
+        </p>
+        </section>
 
-  Can I use Frontend Mentor projects in my portfolio?
+    <section class="accordion-component" >
+        <div class="accordion-header-component" >
+        <p >Can I use Frontend Mentor projects in my portfolio?</p>
+        <img src="./assets/images/icon-plus.svg" alt="" />
+        <img src="./assets/images/icon-minus.svg" alt="" />
+        </div>
 
-  Yes, you can use projects completed on Frontend Mentor in your portfolio. It's an excellent
+        <p >Yes, you can use projects completed on Frontend Mentor in your portfolio. It's an excellent
   way to showcase your skills to potential employers!
+        </p>
+    </section>
 
+        <section class="accordion-component" >
+            <div class="accordion-header-component" >
+        <p >
   How can I get help if I'm stuck on a Frontend Mentor challenge?
-  
-  The best place to get help is inside Frontend Mentor's Discord community. There's a help 
-  channel where you can ask questions and seek support from other community members.
+        </p>
+        <img src="./assets/images/icon-plus.svg" alt="" />
+        <img src="./assets/images/icon-minus.svg" alt="" />
+            </div>
 
-  
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
+        <p >
+  The best place to get help is inside Frontend Mentor's Discord community. There's a help
+  channel where you can ask questions and seek support from other community members.
+        </p>
+        </section>
+
+    </section>
+    </section>
+
+</article >
+</main>
 </body>
 </html>

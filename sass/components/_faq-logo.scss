@@ -1,0 +1,7 @@
+@use '../spacings';
+
+.faq-logo-component {
+  display: flex;
+  gap: var(--sp-300);
+  align-items: center;
+}
