@@ -21,3 +21,9 @@
     content: url("../assets/images/icon-minus.svg");
   }
 }
+
+@media (min-width: 765px) {
+  .accordion-component {
+    max-width: none;
+  }
+}
