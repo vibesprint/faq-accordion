@@ -9,6 +9,7 @@
   .accordion-header {
     display: flex;
     justify-content: space-between;
+    align-items: center;
 
     .icon::before {
       content: url("../assets/images/icon-plus.svg");

@@ -1,10 +1,36 @@
 @use 'globals';
 @use 'components';
 @use 'spacings';
+@use 'fonts';
+@use 'colors';
 
 
 main {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+.faq-logo-component {
+  p {
+    @include fonts.text-preset-4;
+  }
+}
+
+.accordion-component {
+  .accordion-header {
+    p {
+      @include fonts.text-preset-5;
+      color: colors.$purple-950;
+    }
+  }
+
+  > p {
+    @include fonts.text-preset-3;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 0px;
+    color: colors.$purple-600;
+  }
+
 }
