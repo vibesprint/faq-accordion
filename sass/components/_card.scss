@@ -1,11 +1,14 @@
 @use '../spacings';
+@use '../colors';
 
 .card-component {
-  padding: var(--sp-500);
-  border-radius: 16px;
+  padding: var(--sp-300);
+  border-radius: 8px;
   display: flex;
   flex-direction: column;
-  gap: var(--sp-400);
+  gap: var(--sp-300);
+  box-shadow: 0px 32px 56px 0px rgb(80 0 118 / 10%);
+  background-color: colors.$white;
 
   > .card-body {
     display: flex;
