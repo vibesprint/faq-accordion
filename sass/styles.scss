@@ -26,9 +26,12 @@ main {
 
 .accordion-component {
   .accordion-header {
-    p {
-      @include fonts.text-preset-5;
-      color: colors.$purple-950;
+    @include fonts.text-preset-5;
+    color: colors.$purple-950;
+
+    &:hover, &:focus {
+      color: colors.$violet-600;
+      cursor: pointer;
     }
   }
 
