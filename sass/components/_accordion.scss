@@ -1,12 +1,21 @@
 @use '../spacings';
 
-.accordion-header-component {
-  display: flex;
-  justify-content: space-between;
-}
 
 .accordion-component {
   display: flex;
   flex-direction: column;
   gap: var(--sp-300);
+
+  .accordion-header {
+    display: flex;
+    justify-content: space-between;
+
+    .icon::before {
+      content: url("../assets/images/icon-plus.svg");
+    }
+  }
+
+  &[open] .accordion-header .icon::before {
+    content: url("../assets/images/icon-minus.svg");
+  }
 }
